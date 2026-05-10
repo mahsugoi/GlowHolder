@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowHolder — Warm Light for Quiet Moments</title>
+  <meta name="description" content="Lampu LED kayu handcrafted. Cahaya hangat untuk momen tenang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="hdr">
+    <div class="logo">
+      <div class="logo-dot"></div>
+      GlowHolder
+    </div>
+    <nav>
+      <ul style="display:flex;gap:1.8rem;list-style:none">
+        <li><a href="#about">About</a></li>
+        <li><a href="#product">Produk</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#" class="nav-cta" id="nav-wa-link">Order</a>
+    </nav>
+    <button class="ham" id="ham"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mob" id="mob">
+    <button class="mob-x" id="mob-x">✕</button>
+    <a href="#about" onclick="closeMob()">About</a>
+    <a href="#product" onclick="closeMob()">Produk</a>
+    <a href="#faq" onclick="closeMob()">FAQ</a>
+    <a href="#" id="mob-wa-link" onclick="closeMob()">Order via WhatsApp</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-l">
+      <div class="eyebrow fade">Handcrafted in Indonesia</div>
+      <h1 class="fade d1">Warm<br>light for<br><em>quiet</em><br><strong>moments.</strong></h1>
+      <p class="hero-sub fade d2">Lampu LED kayu alami yang dibuat dengan tangan — cahaya hangat 2700K untuk sudut favorit Anda.</p>
+      <div class="actions fade d3">
+        <a href="#product" class="btn-dark">Lihat Produk</a>
+        <a href="#" id="hero-wa-link" class="btn-wa">
+          <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.866-1.703-.99-.447-.124-.773-.011-1.082.212-.308.223-.58.49-.82.783-.24.293-.487.593-.581.961-.094.368-.01.653.165.867.175.214.585.664.888.995s.57.526.87.565c.3.039.75-.013.975-.207.225-.194.577-.52.58-1.174.003-.654-.28-1.43-.578-1.73-.298-.3-.77-.466-1.202-.466-.432 0-.873.147-1.326.49m5.331 5.464c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.866-1.703-.99-.447-.124-.773-.011-1.082.212-.308.223-.58.49-.82.783-.24.293-.487.593-.581.961-.094.368-.01.653.165.867.175.214.585.664.888.995s.57.526.87.565c.3.039.75-.013.975-.207.225-.194.577-.52.58-1.174.003-.654-.28-1.43-.578-1.73-.298-.3-.77-.466-1.202-.466-.432 0-.873.147-1.326.49"/></svg>
+          Order via WA
+        </a>
+      </div>
+    </div>
+    <div class="hero-r">
+      <img class="hero-img fade d2" src="images/hero-product.png" alt="GlowHolder Wooden LED Lamp">
+      <div class="rating-chip">
+        <strong>4.8★</strong>
+        <span>23 reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="mtrack" id="mtrack"></div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="label fade">Tentang Kami</div>
+          <h2 class="fade d1">Lahir dari cinta<br>pada cahaya &amp; <em>keindahan.</em></h2>
+          <p class="body-txt fade d2">GlowHolder adalah proyek yang berangkat dari keyakinan sederhana: sebuah lampu yang baik bisa mengubah suasana ruangan. Kami memilih kayu sebagai material utama karena kehangatan dan karakter alaminya.</p>
+          <p class="body-txt fade d3">Setiap lampu dibuat secara handcrafted — tidak ada dua yang benar-benar identik. Itu yang membuatnya spesial.</p>
+        </div>
+        <img class="about-img fade d2" loading="lazy" src="images/about.jpg" alt="Suasana hangat dengan lampu kayu">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section id="product">
+    <div class="wrap">
+      <div class="product-grid">
+        <!-- gallery -->
+        <div class="fade">
+          <div class="gallery-main">
+            <img id="main-img" src="images/product-main.jpg" alt="GlowHolder Wooden LED Lamp">
+          </div>
+          <div class="thumbs">
+            <button class="on" onclick="swap(this,'images/product-main.jpg')">
+              <img src="images/product-main.jpg" alt="Main view" loading="lazy">
+            </button>
+            <button onclick="swap(this,'images/product-detail-1.jpg')">
+              <img src="images/product-detail-1.jpg" alt="Detail view" loading="lazy">
+            </button>
+            <button onclick="swap(this,'images/product-detail-2.jpg')">
+              <img src="images/product-detail-2.jpg" alt="Lifestyle" loading="lazy">
+            </button>
+          </div>
+        </div>
+        <!-- info -->
+        <div class="fade d2">
+          <div class="label">Produk Unggulan</div>
+          <h2 class="product-name">GlowHolder<br>Wooden LED Lamp</h2>
+          <p class="desc">Lampu LED dengan rangka kayu mahoni solid yang difinishing tangan. Cahaya warm white 2700K, touch control 3 level kecerahan, kabel fabric braided.</p>
+
+          <div class="spec-row">
+            <div class="spec-item"><div class="spec-val">2700K</div><div class="spec-lbl">Suhu Warna</div></div>
+            <div class="spec-item"><div class="spec-val">5W</div><div class="spec-lbl">Daya</div></div>
+            <div class="spec-item"><div class="spec-val">25K jam</div><div class="spec-lbl">Umur LED</div></div>
+            <div class="spec-item"><div class="spec-val">1 Thn</div><div class="spec-lbl">Garansi</div></div>
+          </div>
+
+          <div class="features">
+            <div class="feat"><div class="feat-ico">💡</div><div><h4>LED 2700K</h4><p>Warm white, nyaman di mata</p></div></div>
+            <div class="feat"><div class="feat-ico">🪵</div><div><h4>Kayu Solid</h4><p>Mahoni pilihan, handcrafted</p></div></div>
+            <div class="feat"><div class="feat-ico">✋</div><div><h4>Touch Control</h4><p>3 level kecerahan sentuh</p></div></div>
+            <div class="feat"><div class="feat-ico">🌿</div><div><h4>Eco-Friendly</h4><p>Cat water-based, aman</p></div></div>
+          </div>
+
+          <a href="#" id="product-wa-link" class="btn-wa">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.866-1.703-.99-.447-.124-.773-.011-1.082.212-.308.223-.58.49-.82.783-.24.293-.487.593-.581.961-.094.368-.01.653.165.867.175.214.585.664.888.995s.57.526.87.565c.3.039.75-.013.975-.207.225-.194.577-.52.58-1.174.003-.654-.28-1.43-.578-1.73-.298-.3-.77-.466-1.202-.466-.432 0-.873.147-1.326.49"/></svg>
+            Order via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER SECTION -->
+  <section id="order">
+    <div class="wrap order-inner">
+      <div class="label fade" style="color:var(--caramel);justify-content:center;display:flex">Cara Order</div>
+      <h2 class="fade d1" style="color:var(--white)">Mudah &amp; <em>cepat.</em></h2>
+      <p class="order-sub fade d2">Chat WhatsApp, konfirmasi, transfer, kirim. Selesai!</p>
+      <div class="steps fade d2">
+        <div class="step">
+          <div class="step-n">1</div>
+          <h4>Chat WA</h4>
+          <p>Klik tombol di bawah, pesan otomatis terisi</p>
+        </div>
+        <div class="step">
+          <div class="step-n">2</div>
+          <h4>Konfirmasi</h4>
+          <p>Admin balas cepat, konfirmasi stok</p>
+        </div>
+        <div class="step">
+          <div class="step-n">3</div>
+          <h4>Transfer</h4>
+          <p>BCA / GoPay / OVO / COD area tertentu</p>
+        </div>
+        <div class="step">
+          <div class="step-n">4</div>
+          <h4>Dikirim</h4>
+          <p>Packing aman, dikirim hari yang sama</p>
+        </div>
+      </div>
+      <a href="#" id="order-wa-link" class="btn-wa-big">
+        <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.866-1.703-.99-.447-.124-.773-.011-1.082.212-.308.223-.58.49-.82.783-.24.293-.487.593-.581.961-.094.368-.01.653.165.867.175.214.585.664.888.995s.57.526.87.565c.3.039.75-.013.975-.207.225-.194.577-.52.58-1.174.003-.654-.28-1.43-.578-1.73-.298-.3-.77-.466-1.202-.466-.432 0-.873.147-1.326.49"/></svg>
+        Chat WhatsApp Sekarang
+      </a>
+      <p class="order-note fade">Senin–Sabtu 08.00–21.00 WIB</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="text-align:center">
+      <div class="label fade" style="justify-content:center;display:flex">FAQ</div>
+      <h2 class="fade d1">Ada pertanyaan?</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item fade d1">
+        <button class="faq-q" onclick="faq(this)">Apakah cocok untuk listrik Indonesia?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Ya, adaptor 220V sudah termasuk dalam paket. Tinggal colok, langsung nyala.</div>
+      </div>
+      <div class="faq-item fade d2">
+        <button class="faq-q" onclick="faq(this)">Berapa lama garansi?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Garansi 1 tahun untuk komponen LED dan elektronik. Klaim mudah via WhatsApp.</div>
+      </div>
+      <div class="faq-item fade d3">
+        <button class="faq-q" onclick="faq(this)">Bisa custom ukiran nama?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Bisa! Custom laser engraving tersedia. Hubungi kami via WhatsApp untuk info lebih lanjut.</div>
+      </div>
+      <div class="faq-item fade">
+        <button class="faq-q" onclick="faq(this)">Berapa lama pengiriman?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Jawa 1–2 hari, luar Jawa 3–5 hari kerja via JNE / J&T / SiCepat.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="f-logo">GlowHolder</div>
+    <p class="f-sub">Warm light for quiet moments.</p>
+    <div class="f-links">
+      <a href="#about">About</a>
+      <a href="#product">Produk</a>
+      <a href="#order">Cara Order</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" id="footer-wa-link">WhatsApp</a>
+    </div>
+    <p class="f-copy">© 2025 GlowHolder. Proyek mahasiswa — dibuat dengan ♥</p>
+  </footer>
+
+  <!-- FLOATING WA -->
+  <div class="wa-float">
+    <a href="#" id="float-wa-link" aria-label="Chat WhatsApp dengan GlowHolder">
+      <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.866-1.703-.99-.447-.124-.773-.011-1.082.212-.308.223-.58.49-.82.783-.24.293-.487.593-.581.961-.094.368-.01.653.165.867.175.214.585.664.888.995s.57.526.87.565c.3.039.75-.013.975-.207.225-.194.577-.52.58-1.174.003-.654-.28-1.43-.578-1.73-.298-.3-.77-.466-1.202-.466-.432 0-.873.147-1.326.49"/></svg>
+      <div class="wa-ping"></div>
+    </a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
